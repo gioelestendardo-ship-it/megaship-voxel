@@ -1,0 +1,14 @@
+{
+  "name": "astronave-voxel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "shots": "node tools/shots.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.65.2",
+    "three": "^0.187.0"
+  }
+}

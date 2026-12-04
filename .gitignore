@@ -1,0 +1,6 @@
+node_modules/
+app/trailer/lavoro/
+app/trailer/musica/
+*.mp4
+*.mp3
+*.exe
